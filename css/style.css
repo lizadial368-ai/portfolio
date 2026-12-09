@@ -1,0 +1,189 @@
+/* Remise à zéro et modèle de boîte */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Images adaptatives : jamais plus larges que leur parent */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Charte graphique centralisée */
+
+:root {
+  --couleur-principale: #276fb1;
+  --couleur-foncee: #3a54ec;
+  --couleur-texte: #060606;
+  --couleur-fond: #F3F9F8;
+  --bs-primary-base: #276fb1;
+}
+
+
+/* Styles généraux */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+}
+
+/* Conteneur principal limité et centré */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: var(--couleur-principale);
+  margin-bottom: 12px;
+}
+
+/* En-tête et navigation en flex */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--couleur-principale);
+  padding: 20px;
+}
+
+header h1 {
+  color: #130707;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+/* Grille des projets : 3 colonnes égales, carte vedette sur 2 colonnes */
+.projets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.projet {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #D5E3F0;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #FFFFFF;
+}
+
+.projet.vedette {
+  grid-column: span 2;
+}
+
+.projet h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.projet p {
+  margin-bottom: 10px;
+}
+
+.projet a {
+  margin-top: auto;
+  color: var(--couleur-principale);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Présentation : photo à gauche, texte à droite centré verticalement */
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.presentation img {
+  width: 160px;
+}
+
+.presentation > div {
+  flex: 1;
+}
+
+/* Formulaire en colonne et bouton aligné à droite */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form p {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+form input,
+form textarea {
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  background-color: var(--couleur-principale);
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--couleur-foncee);
+}
+
+form button {
+  align-self: flex-end;
+}
+
+/* Pied de page */
+footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Adaptation mobile / tablette */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .projets {
+    grid-template-columns: 1fr;
+  }
+
+  .projet.vedette {
+    grid-column: span 1;
+  }
+
+  .presentation {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
