@@ -23,4 +23,3 @@ if (titre === null) {
 } else {
   titre.textContent = `Mes projets (${projets.length})`;
 }
-const projets = ["Portfolio personnel", "Premiers programmes en langage C", "Logique formelle et gestion de versions", "Projet final Linux, GitHub et Docker"];
