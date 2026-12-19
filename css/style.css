@@ -14,11 +14,15 @@ img {
 :root {
   --couleur-principale: #276fb1;
   --couleur-foncee: #3a54ec;
-  --couleur-texte: light-dark(#060606, #FFFFFF);
-  --couleur-fond: light-dark(#F3F9F8, #16233A);
+  --couleur-texte: #060606;
+  --couleur-fond: #F3F9F8;
   --bs-primary-base: #276fb1;
 }
-
+/* Mode sombre : les variables de fond et de texte sont inversées */
+.sombre {
+  --couleur-texte: #FFFFFF;
+  --couleur-fond: #16233A;
+}
 
 /* Styles généraux */
 body {
