@@ -4,48 +4,71 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projets - Liza Dial</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Liza Dial</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="projets.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+ <header>
+  <nav class="navbar md:navbar-expand bg-1">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Liza Dial</a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="menu">
+        <div class="drawer-body">
+          <ul class="nav navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+</header>
 
-  <main>
-    <h2>Mes projets</h2>
+  <main class="container py-7">
+  <h1>Mes projets</h1>
 
-    <section class="projets">
-      <article class="projet vedette" id="projet-1">
-        <h3>Portfolio personnel</h3>
-        <p>Création d'un site web statique de trois pages (accueil, projets, contact) avec navigation, structure HTML sémantique et mise en page progressive.</p>
-        <p><strong>Technologies utilisées :</strong> HTML, CSS, Bootstrap, Git, GitHub</p>
-        <a href="index.html">Voir le projet</a>
+  <section class="row">
+    <div class="sm:col-6 md:col-4">
+      <article class="card h-100">
+        <div class="card-body">
+          <h2 class="card-title">Portfolio personnel</h2>
+          <p class="card-text">Création d'un site web statique de trois pages (accueil, projets, contact) avec navigation, structure HTML sémantique et mise en page progressive.</p>
+          <p class="card-text"><strong>Technologies utilisées :</strong> HTML, CSS, Bootstrap, Git, GitHub</p>
+          <a href="index.html" class="btn-solid theme-primary">Voir le projet</a>
+        </div>
       </article>
+    </div>
 
-      <article class="projet" id="projet-2">
-        <h3>Premiers programmes en langage C</h3>
-        <p>Développement de petits programmes en console (conditions, boucles, fonctions et calculs simples) pour appliquer les bases de l'algorithmique.</p>
-        <p><strong>Technologies utilisées :</strong> Langage C, Algorithmique, VS Code</p>
-        <a href="#projet-2">Voir le projet</a>
+    <div class="sm:col-6 md:col-4">
+      <article class="card h-100">
+        <div class="card-body">
+          <h2 class="card-title">Premiers programmes en langage C</h2>
+          <p class="card-text">Développement de petits programmes en console (conditions, boucles, fonctions et calculs simples) pour appliquer les bases de l'algorithmique.</p>
+          <p class="card-text"><strong>Technologies utilisées :</strong> Langage C, Algorithmique, VS Code</p>
+          <a href="#projet-2" class="btn-solid theme-primary">Voir le projet</a>
+        </div>
       </article>
+    </div>
 
-      <article class="projet" id="projet-3">
-        <h3>Logique formelle et gestion de versions</h3>
-        <p>Travail sur le raisonnement logique et organisation du code sur un dépôt GitHub avec suivi régulier des versions.</p>
-        <p><strong>Technologies utilisées :</strong> Logique, Git, GitHub</p>
-        <a href="#projet-3">Voir le projet</a>
+    <div class="sm:col-6 md:col-4">
+      <article class="card h-100">
+        <div class="card-body">
+          <h2 class="card-title">Logique formelle et gestion de versions</h2>
+          <p class="card-text">Travail sur le raisonnement logique et organisation du code sur un dépôt GitHub avec suivi régulier des versions.</p>
+          <p class="card-text"><strong>Technologies utilisées :</strong> Logique, Git, GitHub</p>
+          <a href="#projet-3" class="btn-solid theme-primary">Voir le projet</a>
+        </div>
       </article>
-    </section>
-  </main>
+    </div>
+  </section>
+</main>
   <footer>
     <p>© 2026 Liza Dial</p>
   </footer>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
