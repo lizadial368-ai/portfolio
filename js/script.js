@@ -2,8 +2,13 @@ console.log("script chargé");
 const body = document.querySelector("body");
 const bouton = document.querySelector(".btn-sombre");
 console.log(body);
-console.log(bouton);function basculer() {
+console.log(bouton);
+let clics = 0;
+
+function basculer() {
   body.classList.toggle("sombre");
+  clics = clics + 1;
+  console.log("Clics mode sombre : " + clics);
 }
 
 bouton.addEventListener("click", basculer);
