@@ -63,7 +63,7 @@ h2 {
   border-radius: 50%;
 }
 
-.presentation > div {
+.presentation div {
   flex: 1;
 }
 /* Cartes projets : bouton toujours en bas */
