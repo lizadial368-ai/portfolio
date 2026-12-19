@@ -90,6 +90,22 @@ textarea {
   background-color: var(--couleur-fond);
   color: var(--couleur-texte);
 }
+/* Tableau du parcours */
+table {
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid var(--couleur-principale);
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--couleur-principale);
+  color: #FFFFFF;
+}
 /* Pied de page */
 footer {
   max-width: 960px;
