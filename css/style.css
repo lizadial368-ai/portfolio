@@ -58,7 +58,9 @@ h2 {
 }
 
 .presentation img {
-  width: 160px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
 }
 
 .presentation > div {
