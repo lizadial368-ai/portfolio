@@ -12,7 +12,7 @@ function basculer() {
 }
 
 bouton.addEventListener("click", basculer);
-const projets = ["Portfolio personnel", "Premiers programmes en langage C", "Logique formelle et gestion de versions"];
+const projets = ["Portfolio personnel", "Logique formelle et gestion de versions", "Projet final Linux, GitHub et Docker"];
 for (const projet of projets) {
   console.log(projet);
 }
