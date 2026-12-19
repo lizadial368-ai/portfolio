@@ -67,7 +67,7 @@ h2 {
   flex: 1;
 }
 /* Cartes projets : bouton toujours en bas */
-.card-body {
+.card .card-body {
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -118,10 +118,20 @@ th {
 }
 .row div {
   display: flex;
+  flex-direction: column;
 }
 
 .row article {
   flex: 1;
+}
+/* Cartes de même hauteur */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+.card {
+  height: 100%;
 }
 /* Compétences en étiquettes */
 .competences {
