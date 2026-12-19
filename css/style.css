@@ -43,43 +43,8 @@ section {
 h2 {
   color: var(--couleur-principale);
   margin-bottom: 12px;
-}
+  }
 
-/* Grille des projets : 3 colonnes égales, carte vedette sur 2 colonnes */
-.projets {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.projet {
-  display: flex;
-  flex-direction: column;
-  border: 2px solid #D5E3F0;
-  border-radius: 10px;
-  padding: 20px;
-  background-color: #FFFFFF;
-}
-
-.projet.vedette {
-  grid-column: span 2;
-}
-
-.projet h3 {
-  margin-top: 0;
-  margin-bottom: 8px;
-}
-
-.projet p {
-  margin-bottom: 10px;
-}
-
-.projet a {
-  margin-top: auto;
-  color: var(--couleur-principale);
-  font-weight: 700;
-  text-decoration: none;
-}
 
 /* Présentation : photo à gauche, texte à droite centré verticalement */
 .presentation {
@@ -95,24 +60,16 @@ h2 {
 .presentation > div {
   flex: 1;
 }
-
-/* Formulaire en colonne et bouton aligné à droite */
-form {
+/* Cartes projets : bouton toujours en bas */
+.card-body {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  height: 100%;
 }
 
-form p {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-form input,
-form textarea {
-  padding: 8px;
-  font-size: 16px;
+.card-body a {
+  margin-top: auto;
+  align-self: flex-start;
 }
 /* Pied de page */
 footer {
@@ -122,21 +79,8 @@ footer {
 }
 
 /* Adaptation mobile / tablette */
+/* Adaptation mobile / tablette */
 @media (max-width: 768px) {
-  header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
-
-  .projets {
-    grid-template-columns: 1fr;
-  }
-
-  .projet.vedette {
-    grid-column: span 1;
-  }
-
   .presentation {
     flex-direction: column;
     align-items: flex-start;
