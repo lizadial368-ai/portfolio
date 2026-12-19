@@ -16,8 +16,8 @@ img {
 :root {
   --couleur-principale: #276fb1;
   --couleur-foncee: #3a54ec;
-  --couleur-texte: #060606;
-  --couleur-fond: #F3F9F8;
+  --couleur-texte: light-dark(#060606, #FFFFFF);
+  --couleur-fond: light-dark(#F3F9F8, #16233A);
   --bs-primary-base: #276fb1;
 }
 
