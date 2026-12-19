@@ -135,6 +135,11 @@ th {
   padding: 8px 16px;
   border-radius: 20px;
 }
+
+.competences li:hover {
+  background-color: var(--couleur-principale);
+  color: #FFFFFF;
+}
 /* Pied de page */
 footer {
   max-width: 960px;
