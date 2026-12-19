@@ -120,6 +120,21 @@ th {
 .row article {
   flex: 1;
 }
+/* Compétences en étiquettes */
+.competences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.competences li {
+  background-color: #DCE9F2;
+  color: #060606;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
 /* Pied de page */
 footer {
   max-width: 960px;
