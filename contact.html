@@ -35,17 +35,40 @@
     <label for="nom" class="form-label">Nom</label>
     <input type="text" class="form-control" id="nom" name="nom" required>
   </div>
-
   <div class="form-field">
     <label for="email" class="form-label">E-mail</label>
     <input type="email" class="form-control" id="email" name="email" required>
   </div>
-
+<div class="form-field">
+  <label for="sujet" class="form-label">Sujet</label>
+  <select class="form-control" id="sujet" name="sujet" required>
+    <option value="">Choisir un sujet</option>
+    <option value="projet">Un projet</option>
+    <option value="question">Une question</option>
+    <option value="autre">Autre</option>
+  </select>
+</div>
   <div class="form-field">
     <label for="message" class="form-label">Message</label>
     <textarea class="form-control" id="message" name="message" required></textarea>
   </div>
-
+<div class="form-field">
+  <p>Me répondre par :</p>
+  <label>
+    <input type="radio" name="reponse" value="email" required>
+    E-mail
+  </label>
+  <label>
+    <input type="radio" name="reponse" value="telephone">
+    Téléphone
+  </label>
+</div>
+<div class="form-field">
+  <label>
+    <input type="checkbox" name="copie" value="oui">
+    Recevoir une copie de mon message
+  </label>
+</div>
   <button type="submit" class="btn-solid theme-primary align-self-end">Envoyer</button>
 </form>
 

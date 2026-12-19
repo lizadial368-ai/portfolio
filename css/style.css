@@ -81,7 +81,8 @@ label {
 }
 
 input,
-textarea {
+textarea,
+select {
   background-color: var(--couleur-fond);
   color: var(--couleur-texte);
 }
