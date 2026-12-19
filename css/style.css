@@ -75,6 +75,21 @@ h2 {
   margin-top: auto;
   align-self: flex-start;
 }
+/* Formulaire et cartes : suivre les variables de la charte */
+label {
+  color: var(--couleur-texte);
+}
+
+input,
+textarea {
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+}
+
+.card {
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+}
 /* Pied de page */
 footer {
   max-width: 960px;
